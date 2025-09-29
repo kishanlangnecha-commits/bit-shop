@@ -1,0 +1,32 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Board base -->
+  <rect x="10" y="10" width="280" height="180" rx="5" fill="#1A1A1A" />
+  
+  <!-- ESP32 module -->
+  <rect x="80" y="50" width="140" height="100" rx="5" fill="#303030" />
+  <rect x="100" y="70" width="100" height="60" rx="2" fill="silver" />
+  <text x="150" y="105" font-family="Arial" font-size="12" fill="#303030" text-anchor="middle">ESP32</text>
+  
+  <!-- USB Connector -->
+  <rect x="10" y="80" width="50" height="40" rx="5" fill="silver" />
+  <rect x="15" y="90" width="40" height="20" fill="#303030" />
+  
+  <!-- Pins -->
+  <rect x="20" y="20" width="260" height="10" fill="#FFD700" />
+  <rect x="20" y="170" width="260" height="10" fill="#FFD700" />
+  
+  <!-- Power LED -->
+  <circle cx="250" cy="50" r="5" fill="red" />
+  
+  <!-- TX/RX LEDs -->
+  <circle cx="250" cy="70" r="5" fill="blue" />
+  <circle cx="250" cy="90" r="5" fill="green" />
+  
+  <!-- Reset button -->
+  <rect x="230" cy="120" width="20" height="20" rx="3" fill="#B4B4B4" />
+  <text x="240" y="135" font-family="Arial" font-size="8" fill="black" text-anchor="middle">RST</text>
+  
+  <!-- Board label -->
+  <text x="150" y="35" font-family="Arial" font-size="14" font-weight="bold" fill="white" text-anchor="middle">ESP32 DevKit</text>
+  <text x="150" y="160" font-family="Arial" font-size="10" fill="white" text-anchor="middle">Wi-Fi + Bluetooth Module</text>
+</svg> 

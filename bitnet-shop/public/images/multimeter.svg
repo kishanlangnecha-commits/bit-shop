@@ -1,0 +1,58 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect x="0" y="0" width="300" height="200" fill="#F5F5F5" />
+  
+  <!-- Main body -->
+  <rect x="60" y="10" width="180" height="180" rx="10" fill="#F9A825" />
+  <rect x="70" y="20" width="160" height="160" rx="5" fill="#333" />
+  
+  <!-- Display -->
+  <rect x="80" y="30" width="140" height="50" rx="2" fill="#DDD" />
+  <rect x="85" y="35" width="130" height="40" rx="1" fill="#9BDBFF" />
+  <text x="150" y="65" font-family="'Courier New', monospace" font-size="30" fill="#000" text-anchor="middle">8.88</text>
+  <text x="115" y="55" font-family="Arial" font-size="14" fill="#000">V</text>
+  <text x="90" y="48" font-family="Arial" font-size="10" fill="#000">DC</text>
+  
+  <!-- Rotary switch -->
+  <circle cx="150" cy="120" r="30" fill="#222" />
+  <circle cx="150" cy="120" r="28" fill="#444" />
+  <circle cx="150" cy="120" r="15" fill="#222" />
+  <line x1="150" y1="120" x2="165" y2="105" stroke="white" stroke-width="2" />
+  
+  <!-- Switch markings -->
+  <text x="185" y="110" font-family="Arial" font-size="8" fill="white">V</text>
+  <text x="185" y="120" font-family="Arial" font-size="8" fill="white">mA</text>
+  <text x="185" y="130" font-family="Arial" font-size="8" fill="white">Ω</text>
+  <text x="115" y="110" font-family="Arial" font-size="8" fill="white">Hz</text>
+  <text x="115" y="120" font-family="Arial" font-size="8" fill="white">°C</text>
+  <text x="115" y="130" font-family="Arial" font-size="8" fill="white">OFF</text>
+  
+  <!-- Button section -->
+  <g transform="translate(90, 160)">
+    <rect x="0" y="0" width="20" height="10" rx="2" fill="#0077CC" />
+    <rect x="30" y="0" width="20" height="10" rx="2" fill="#CC0000" />
+    <rect x="60" y="0" width="20" height="10" rx="2" fill="#FFFF00" />
+    <rect x="90" y="0" width="20" height="10" rx="2" fill="#00CC00" />
+    <text x="10" y="8" font-family="Arial" font-size="6" fill="white" text-anchor="middle">HOLD</text>
+    <text x="40" y="8" font-family="Arial" font-size="6" fill="white" text-anchor="middle">REL</text>
+    <text x="70" y="8" font-family="Arial" font-size="6" fill="black" text-anchor="middle">MAX</text>
+    <text x="100" y="8" font-family="Arial" font-size="6" fill="white" text-anchor="middle">LIGHT</text>
+  </g>
+  
+  <!-- Probe jacks -->
+  <circle cx="100" cy="190" r="5" fill="black" />
+  <circle cx="150" cy="190" r="5" fill="red" />
+  <circle cx="200" cy="190" r="5" fill="black" />
+  <text x="100" y="185" font-family="Arial" font-size="6" fill="white" text-anchor="middle">COM</text>
+  <text x="150" y="185" font-family="Arial" font-size="6" fill="white" text-anchor="middle">10A</text>
+  <text x="200" y="185" font-family="Arial" font-size="6" fill="white" text-anchor="middle">VΩmA</text>
+  
+  <!-- Rubber holster -->
+  <path d="M 60,10 L 55,5 L 55,195 L 60,190 Z" fill="#666" />
+  <path d="M 240,10 L 245,5 L 245,195 L 240,190 Z" fill="#666" />
+  <path d="M 60,190 L 55,195 L 245,195 L 240,190 Z" fill="#666" />
+  <path d="M 60,10 L 55,5 L 245,5 L 240,10 Z" fill="#666" />
+  
+  <!-- Label -->
+  <text x="150" y="15" font-family="Arial" font-size="10" font-weight="bold" fill="white" text-anchor="middle">DIGITAL MULTIMETER</text>
+</svg> 

@@ -1,0 +1,38 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect x="0" y="0" width="300" height="200" fill="#F5F5F5" />
+  
+  <!-- Red jumper wire -->
+  <path d="M 30,30 C 70,40 120,60 190,40" stroke="red" stroke-width="4" fill="none" />
+  <rect x="20" y="28" width="10" height="4" fill="black" />
+  <rect x="190" y="38" width="10" height="4" fill="black" />
+  
+  <!-- Blue jumper wire -->
+  <path d="M 40,80 C 90,60 160,90 230,70" stroke="blue" stroke-width="4" fill="none" />
+  <rect x="30" y="78" width="10" height="4" fill="black" />
+  <rect x="230" y="68" width="10" height="4" fill="black" />
+  
+  <!-- Green jumper wire -->
+  <path d="M 60,140 C 100,130 180,150 250,120" stroke="green" stroke-width="4" fill="none" />
+  <rect x="50" y="138" width="10" height="4" fill="black" />
+  <rect x="250" y="118" width="10" height="4" fill="black" />
+  
+  <!-- Yellow jumper wire -->
+  <path d="M 35,170 C 80,160 150,180 210,160" stroke="yellow" stroke-width="4" fill="none" />
+  <rect x="25" y="168" width="10" height="4" fill="black" />
+  <rect x="210" y="158" width="10" height="4" fill="black" />
+  
+  <!-- White jumper wire -->
+  <path d="M 50,50 C 100,80 150,70 220,100" stroke="white" stroke-width="4" fill="none" stroke-opacity="0.8" />
+  <rect x="40" y="48" width="10" height="4" fill="black" />
+  <rect x="220" y="98" width="10" height="4" fill="black" />
+  
+  <!-- Black jumper wire -->
+  <path d="M 70,110 C 130,100 180,120 240,150" stroke="black" stroke-width="4" fill="none" />
+  <rect x="60" y="108" width="10" height="4" fill="black" />
+  <rect x="240" y="148" width="10" height="4" fill="black" />
+  
+  <!-- Label -->
+  <rect x="70" y="10" width="160" height="25" rx="5" fill="white" stroke="#DDD" stroke-width="1" />
+  <text x="150" y="27" font-family="Arial" font-size="14" font-weight="bold" fill="#333" text-anchor="middle">Jumper Wire Kit</text>
+</svg> 

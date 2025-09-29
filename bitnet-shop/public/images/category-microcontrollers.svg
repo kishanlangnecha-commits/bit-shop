@@ -1,0 +1,103 @@
+<svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with gradient -->
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3498db;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2980b9;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="400" height="250" fill="url(#grad1)" />
+
+  <!-- Grid pattern -->
+  <g stroke="rgba(255,255,255,0.2)" stroke-width="1">
+    <g id="vertical-lines">
+      <line x1="25" y1="0" x2="25" y2="250" />
+      <line x1="50" y1="0" x2="50" y2="250" />
+      <line x1="75" y1="0" x2="75" y2="250" />
+      <line x1="100" y1="0" x2="100" y2="250" />
+      <line x1="125" y1="0" x2="125" y2="250" />
+      <line x1="150" y1="0" x2="150" y2="250" />
+      <line x1="175" y1="0" x2="175" y2="250" />
+      <line x1="200" y1="0" x2="200" y2="250" />
+      <line x1="225" y1="0" x2="225" y2="250" />
+      <line x1="250" y1="0" x2="250" y2="250" />
+      <line x1="275" y1="0" x2="275" y2="250" />
+      <line x1="300" y1="0" x2="300" y2="250" />
+      <line x1="325" y1="0" x2="325" y2="250" />
+      <line x1="350" y1="0" x2="350" y2="250" />
+      <line x1="375" y1="0" x2="375" y2="250" />
+    </g>
+    <g id="horizontal-lines">
+      <line x1="0" y1="25" x2="400" y2="25" />
+      <line x1="0" y1="50" x2="400" y2="50" />
+      <line x1="0" y1="75" x2="400" y2="75" />
+      <line x1="0" y1="100" x2="400" y2="100" />
+      <line x1="0" y1="125" x2="400" y2="125" />
+      <line x1="0" y1="150" x2="400" y2="150" />
+      <line x1="0" y1="175" x2="400" y2="175" />
+      <line x1="0" y1="200" x2="400" y2="200" />
+      <line x1="225" y1="50" x2="225" y2="200" />
+    </g>
+  </g>
+
+  <!-- Microcontroller representation -->
+  <g transform="translate(100, 75)">
+    <!-- Main chip -->
+    <rect x="0" y="0" width="100" height="100" rx="10" fill="#333" stroke="#555" stroke-width="2" />
+    
+    <!-- Pins -->
+    <g fill="#999">
+      <!-- Left pins -->
+      <rect x="-10" y="10" width="10" height="5" />
+      <rect x="-10" y="20" width="10" height="5" />
+      <rect x="-10" y="30" width="10" height="5" />
+      <rect x="-10" y="40" width="10" height="5" />
+      <rect x="-10" y="50" width="10" height="5" />
+      <rect x="-10" y="60" width="10" height="5" />
+      <rect x="-10" y="70" width="10" height="5" />
+      <rect x="-10" y="80" width="10" height="5" />
+      
+      <!-- Right pins -->
+      <rect x="100" y="10" width="10" height="5" />
+      <rect x="100" y="20" width="10" height="5" />
+      <rect x="100" y="30" width="10" height="5" />
+      <rect x="100" y="40" width="10" height="5" />
+      <rect x="100" y="50" width="10" height="5" />
+      <rect x="100" y="60" width="10" height="5" />
+      <rect x="100" y="70" width="10" height="5" />
+      <rect x="100" y="80" width="10" height="5" />
+    </g>
+    
+    <!-- Chip label -->
+    <text x="50" y="40" font-family="Arial" font-size="12" fill="white" text-anchor="middle">MICRO</text>
+    <text x="50" y="60" font-family="Arial" font-size="12" fill="white" text-anchor="middle">CONTROLLER</text>
+    <text x="50" y="80" font-family="Arial" font-size="16" fill="#0F0" text-anchor="middle">ATmega328</text>
+  </g>
+
+  <!-- Circuit traces -->
+  <g stroke="#FFD700" stroke-width="2" fill="none">
+    <path d="M 90, 125 C 50, 125 50, 150 30, 150" />
+    <path d="M 210, 90 C 250, 90 250, 60 280, 60" />
+    <path d="M 210, 100 C 240, 100 240, 120 290, 120" />
+    <path d="M 210, 110 C 230, 110 230, 170 300, 170" />
+  </g>
+  
+  <!-- LED components -->
+  <circle cx="280" cy="60" r="6" fill="red" />
+  <circle cx="290" cy="120" r="6" fill="green" />
+  <circle cx="300" cy="170" r="6" fill="blue" />
+  
+  <!-- Resistors -->
+  <g transform="translate(30, 150)">
+    <rect width="30" height="10" fill="#FFA500" stroke="#996300" stroke-width="1" />
+    <line x1="5" y1="0" x2="5" y2="10" stroke="#996300" stroke-width="1" />
+    <line x1="10" y1="0" x2="10" y2="10" stroke="#996300" stroke-width="1" />
+    <line x1="15" y1="0" x2="15" y2="10" stroke="#996300" stroke-width="1" />
+    <line x1="20" y1="0" x2="20" y2="10" stroke="#996300" stroke-width="1" />
+    <line x1="25" y1="0" x2="25" y2="10" stroke="#996300" stroke-width="1" />
+  </g>
+
+  <!-- Category label -->
+  <rect x="20" y="20" width="360" height="35" rx="10" fill="rgba(0,0,0,0.6)" />
+  <text x="200" y="45" font-family="Arial" font-size="24" font-weight="bold" fill="white" text-anchor="middle">MICROCONTROLLERS</text>
+</svg> 
